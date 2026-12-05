@@ -1,1 +1,2 @@
 Events: submitted, status changed, interview scheduled.
+Email alert: notify students when an application status changes.
