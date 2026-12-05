@@ -6,3 +6,5 @@ Eligibility status: Eligible
 Skills: Java, SQL, communication
 Contact preference: Phone
 Portfolio: https://example.invalid/aanya
+Availability: Summer internship
+Preferred location: Bengaluru
