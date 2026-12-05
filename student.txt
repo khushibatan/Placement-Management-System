@@ -2,7 +2,7 @@
 Name: Aanya Sharma
 Program: B.Tech Computer Science
 Year: Third year
-Eligibility status: Pending review
+Eligibility status: Eligible
 Skills: Java, SQL, communication
 Contact preference: Email
 Portfolio: https://example.invalid/aanya
