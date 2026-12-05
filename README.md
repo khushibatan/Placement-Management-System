@@ -1,5 +1,5 @@
-﻿# Placement Management System
+# Placement Management System
 
 Practice repository for students, employers, and placement applications.
 
-Contributions: student profile team maintains candidate records.
+Contributions: student profile team maintains candidate records; company jobs team maintains employer listings.
