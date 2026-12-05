@@ -1,0 +1,8 @@
+﻿Student profile
+Name: Aanya Sharma
+Program: B.Tech Computer Science
+Year: Third year
+Eligibility status: Pending review
+Skills: Java, SQL, communication
+Contact preference: Email
+Portfolio: https://example.invalid/aanya
