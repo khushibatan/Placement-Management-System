@@ -4,3 +4,4 @@ Application status: Submitted
 Interview stage: Not scheduled
 Application form fields: student ID, resume, role
 Review owner: Placement Office
+Form fix: preserve resume filename during edits.
