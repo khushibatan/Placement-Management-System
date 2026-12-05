@@ -2,4 +2,4 @@
 
 Practice repository for students, employers, and placement applications.
 
-Contributions: maintainers collaborate through focused feature branches.
+Contributions: student profile team maintains candidate records.
