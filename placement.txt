@@ -6,3 +6,4 @@ Application form fields: student ID, resume, role
 Review owner: Placement Office
 Eligibility validation checks CGPA and backlogs.
 Status tracking: Submitted, Review, Interview, Offer, Rejected.
+Form fix: preserve resume filename during edits.
