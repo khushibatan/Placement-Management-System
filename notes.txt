@@ -1,0 +1,2 @@
+﻿Lab notes: use focused branches, review diffs, and retain a clear audit trail.
+Development integrates work before release.
