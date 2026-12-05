@@ -1,0 +1,1 @@
+Development branch: integration-ready changes are prepared before a stable release.
